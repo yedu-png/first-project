@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Your Name | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Portfolio of Your Name – web developer and designer."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="logo">Your<span>Logo</span></div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I am</p>
+          <h1>Your Name</h1>
+          <p class="subtitle">
+            Frontend Developer • UI/UX Enthusiast • Problem Solver
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="#contact" class="btn ghost">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <!-- Replace with your image if you like -->
+          <div class="avatar-placeholder">
+            <span>YN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I am a web developer passionate about creating clean, modern, and
+          responsive user interfaces. I enjoy turning complex problems into
+          simple, beautiful experiences.
+        </p>
+        <div class="about-grid">
+          <div>
+            <h3>Skills</h3>
+            <ul class="tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Git</li>
+            </ul>
+          </div>
+          <div>
+            <h3>What I Do</h3>
+            <p>
+              I build responsive websites, single-page apps, and interactive
+              UIs. I care about performance, accessibility, and maintainable
+              code.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Project One</h3>
+            <p>
+              Short description of your project. Explain what it does and which
+              technologies you used.
+            </p>
+            <p class="project-tech">HTML • CSS • JavaScript</p>
+            <a href="#" class="project-link">View project</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Project Two</h3>
+            <p>
+              Another project description. Highlight what makes this project
+              interesting or unique.
+            </p>
+            <p class="project-tech">React • API Integration</p>
+            <a href="#" class="project-link">View project</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Project Three</h3>
+            <p>
+              Describe a personal or client project that you are proud of.
+            </p>
+            <p class="project-tech">Node.js • Express</p>
+            <a href="#" class="project-link">View project</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>
+          Interested in working together or have a question? Feel free to reach
+          out.
+        </p>
+        <div class="contact-box">
+          <p><strong>Email</strong>: <a href="mailto:you@example.com">you@example.com</a></p>
+          <p><strong>GitHub</strong>: <a href="https://github.com/your-username" target="_blank">github.com/your-username</a></p>
+          <p><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/your-username" target="_blank">linkedin.com/in/your-username</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
